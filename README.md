@@ -453,3 +453,10 @@ is claimed.
   distribute this software and its documentation for any purpose and without fee is
   hereby granted, without any conditions or restrictions. This software is provided
   "as is" without express or implied warranty.
+
+
+## DERIVATIVE WORKS (MODS)
+
+For general information on creating derivative works, please refer to the [Modding, Naming & Licensing Policy](https://github.com/etlegacy/etlegacy/wiki/Modding%2C-Naming-%26-Licensing-Policy).
+
+If you use AI tools in your development, ensure that your coding agent is configured to follow the [AI Coding Agent Rules & Project Constraints](https://github.com/etlegacy/etlegacy/wiki/AI-Agent-Rules-Constraints).
